@@ -17,8 +17,8 @@
 				"action": "DropContents",
 				"stack": { "type": "item", "code": "saucealot:spicyqueso" }
 			},
-			"nutritionPropsPerLitre": { "satiety": 1000, "foodcategory": "Dairy" },
-			"nutritionPropsPerLitreWhenInMeal": { "satiety": 1000, "foodcategory": "Dairy" }
+			"nutritionPropsPerLitre": { "satiety": 1250, "foodcategory": "Dairy" },
+			"nutritionPropsPerLitreWhenInMeal": { "satiety": 1250, "foodcategory": "Dairy" }
 		}
 	},
 	"shape": { "base": "game:item/liquid" },

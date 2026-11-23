@@ -17,8 +17,8 @@
 				"action": "DropContents",
 				"stack": { "type": "item", "code": "saucealot:queso" }
 			},
-			"nutritionPropsPerLitre": { "satiety": 900, "foodcategory": "Dairy" },
-			"nutritionPropsPerLitreWhenInMeal": { "satiety": 900, "foodcategory": "Dairy" }
+			"nutritionPropsPerLitre": { "satiety": 1125, "foodcategory": "Dairy" },
+			"nutritionPropsPerLitreWhenInMeal": { "satiety": 1125, "foodcategory": "Dairy" }
 		}
 	},
 	"shape": { "base": "game:item/liquid" },
