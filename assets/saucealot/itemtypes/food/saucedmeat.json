@@ -286,10 +286,10 @@
 		{ "code": "type", "states": ["raw", "cookedpartbaked", "cooked", "cookedcharred" ] }
 	],
 	"shapebytype":	{
-		"@*-redmeat-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "game:item/food/meat/red"},
-		"@*-bushmeat-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "game:item/food/meat/{meat}"},
-		"@*-poultry-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "game:item/food/meat/{meat}"},
-		"@*-fish-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "game:item/food/meat/fish"},
+		"@*-redmeat-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "saucealot:item/food/meat/red"},
+		"@*-bushmeat-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "saucealot:item/food/meat/{meat}"},
+		"@*-poultry-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "saucealot:item/food/meat/{meat}"},
+		"@*-fish-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "saucealot:item/food/meat/fish"},
 		"@*-bisonleg-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "feverstonewilds:item/drops/bisonleg"},
 		"@*-ribs-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "feverstonewilds:item/drops/ribs"},
 		"@*-cockatricetail-(cookedpartbaked|cooked|cookedcharred|raw)": {"base": "feverstonewilds:item/drops/cockatricetail"}

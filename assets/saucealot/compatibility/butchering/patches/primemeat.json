@@ -14,7 +14,7 @@
     "op": "add",
     "path": "/shapebytype/@*-primemeat-(cookedpartbaked|cooked|cookedcharred|raw)",
     "value": {
-      "base": "butchering:items/resources/primemeat"
+      "base": "saucealot:item/food/meat/primemeat"
     },
     "file": "saucealot:itemtypes/food/saucedmeat.json",
     "dependsOn": [

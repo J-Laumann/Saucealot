@@ -1,0 +1,162 @@
+[
+	{
+		"op": "addeach",
+		"path": "/0/ingredients/1/inputs/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucednugget-*-raw",
+				"quantity": 1,
+				"allowedVariants": [
+					"bushmeat",
+					"poultry",
+					"redmeat"
+				],
+				"name": "meat"
+			}
+		],
+		"file": "butchering:recipes/kneading/meatnuggetsausages.json",
+		"side": "server",
+		"dependsOn": [
+			{ "modid": "expandedfoods" },
+			{ "modid": "butchering" }
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/1/ingredients/1/inputs/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucednugget-*-raw",
+				"quantity": 1,
+				"allowedVariants": [
+					"bushmeat",
+					"poultry",
+					"redmeat"
+				],
+				"name": "meat"
+			}
+		],
+		"file": "butchering:recipes/kneading/meatnuggetsausages.json",
+		"side": "server",
+		"dependsOn": [
+			{ "modid": "expandedfoods" },
+			{ "modid": "butchering" }
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/2/ingredients/1/inputs/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucednugget-*-raw",
+				"quantity": 1,
+				"allowedVariants": [
+					"bushmeat",
+					"poultry",
+					"redmeat"
+				],
+				"name": "meat"
+			}
+		],
+		"file": "butchering:recipes/kneading/meatnuggetsausages.json",
+		"side": "server",
+		"dependsOn": [
+			{ "modid": "expandedfoods" },
+			{ "modid": "butchering" }
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/3/ingredients/1/inputs/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucednugget-*-raw",
+				"quantity": 1,
+				"allowedVariants": [
+					"bushmeat",
+					"poultry",
+					"redmeat"
+				],
+				"name": "meat"
+			}
+		],
+		"file": "butchering:recipes/kneading/meatnuggetsausages.json",
+		"side": "server",
+		"dependsOn": [
+			{ "modid": "expandedfoods" },
+			{ "modid": "butchering" }
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/0/ingredients/1/inputs/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucednugget-fish-raw",
+				"quantity": 1
+			}
+		],
+		"file": "butchering:recipes/kneading/fishnuggetsausages.json",
+		"side": "server",
+		"dependsOn": [
+			{ "modid": "expandedfoods" },
+			{ "modid": "butchering" }
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/1/ingredients/1/inputs/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucednugget-fish-raw",
+				"quantity": 1
+			}
+		],
+		"file": "butchering:recipes/kneading/fishnuggetsausages.json",
+		"side": "server",
+		"dependsOn": [
+			{ "modid": "expandedfoods" },
+			{ "modid": "butchering" }
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/2/ingredients/1/inputs/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucednugget-fish-raw",
+				"quantity": 1
+			}
+		],
+		"file": "butchering:recipes/kneading/fishnuggetsausages.json",
+		"side": "server",
+		"dependsOn": [
+			{ "modid": "expandedfoods" },
+			{ "modid": "butchering" }
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/3/ingredients/1/inputs/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucednugget-fish-raw",
+				"quantity": 1
+			}
+		],
+		"file": "butchering:recipes/kneading/fishnuggetsausages.json",
+		"side": "server",
+		"dependsOn": [
+			{ "modid": "expandedfoods" },
+			{ "modid": "butchering" }
+		]
+	}
+]

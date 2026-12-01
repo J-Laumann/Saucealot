@@ -166,10 +166,10 @@
 		{ "code": "type", "states": ["raw", "cookedpartbaked", "cooked", "cookedcharred"] }
 	],
 	"shapebytype": {
-		"saucednugget-fish-raw": { "base": "expandedfoods:item/food/meat/fish-nugget" },
-		"@saucednugget-fish-(cookedpartbaked|cooked|cookedcharred)": { "base": "expandedfoods:item/food/meat/fish-cooked" },
-		"*-raw": { "base": "expandedfoods:item/food/meat/{meat}-nugget" },
-		"@*-(cookedpartbaked|cooked|cookedcharred)": { "base": "expandedfoods:item/food/meat/{meat}-cooked" }
+		"saucednugget-fish-raw": { "base": "saucealot:item/food/meat/fish-nugget" },
+		"@saucednugget-fish-(cookedpartbaked|cooked|cookedcharred)": { "base": "saucealot:item/food/meat/fish-cooked" },
+		"*-raw": { "base": "saucealot:item/food/meat/{meat}-nugget" },
+		"@*-(cookedpartbaked|cooked|cookedcharred)": { "base": "saucealot:item/food/meat/{meat}-cooked" }
 	},
 	"texturesByType": {
 		"*-raw": {
