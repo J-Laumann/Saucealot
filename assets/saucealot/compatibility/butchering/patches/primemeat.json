@@ -163,21 +163,7 @@
     "value": {
       "texture": "game:block/food/pie/fill-redmeat",
       "partType": "Filling",
-      "mixingCodes": ["protein",
-        "soyredmeat", "soymeat",
-        "cheddarredmeat", "blueredmeat", "cottageredmeat", "cheddarmeat", "bluemeat", "cottagemeat", "cheesemeat",
-        "redmeatmushroomblack", "redmeatmushroomyellow", "redmeatmushroomoffwhite", "redmeatmushroomorange", "redmeatmushroomdevilstooth", "redmeatmushroomred", "redmeatmushroomgreen", "redmeatmushroomblue", "redmeatmushroomlobster", "redmeatmushroombrown", "redmeatmushroomwhite", "redmeatmushroompurple", "redmeatmushroompink", "redmeatmushroom", "meatmushroom",
-        "redmeatpeanut", "redmeatwalnut", "redmeatnut", "meatnut",
-        "redmeatquiche", "meatquiche",
-        "redmeatbellpepper", "redmeatcabbage", "redmeatcassava", "redmeatcarrot", "redmeatfennel", "redmeatolive", "redmeatonion", "redmeatparsnip", "redmeatpumpkin", "redmeatturnip", "redmeatveg", "potpie",
-        "redmeatapple", "redmeatbeautyberry", "redmeatblackberry", "redmeatblackcurrant", "redmeatblueberry", "redmeatbreadfruit", "redmeatcactusfruit,", "redmeatcherry", "redmeatcloudberry", "redmeatcranberry", "redmeatgooseberry", "redmeatguava", "redmeatkumquat", "redmeatlychee", "redmeatmango", "redmeatorange", "redmeatpeach", "redmeatpear", "redmeatpineapple", "redmeatplumnatal", "redmeatpomegranate", "redmeatraspberry", "redmeatredcurrant", "redmeatsaguaro", "redmeatstrawberry", "redmeatwhitecurrant", "redmeatfruit", "meatfruit",
-        "cheesemeatmushroom", "cheesemeatveg",
-        "meatfruitveg",
-        "meatvegquiche", "meatmushroomquiche",
-        "soypotpie",
-        "nutmeatveg",
-        "nutfruitmeatveg",
-        "cheesemeatvegmushroom"]
+      "mixingCodes": ["protein", "soyredmeat", "soymeat", "cheddarredmeat", "blueredmeat", "cottageredmeat", "cheddarmeat", "bluemeat", "cottagemeat", "cheesemeat", "redmeatmushroomblack", "redmeatmushroomyellow", "redmeatmushroomoffwhite", "redmeatmushroomorange", "redmeatmushroomdevilstooth", "redmeatmushroomred", "redmeatmushroomgreen", "redmeatmushroomblue", "redmeatmushroomlobster", "redmeatmushroombrown", "redmeatmushroomwhite", "redmeatmushroompurple", "redmeatmushroompink", "redmeatmushroom", "meatmushroom", "redmeatpeanut", "redmeatwalnut", "redmeatnut", "meatnut", "redmeatquiche", "meatquiche", "redmeatbellpepper", "redmeatcabbage", "redmeatcassava", "redmeatcarrot", "redmeatfennel", "redmeatolive", "redmeatonion", "redmeatparsnip", "redmeatpumpkin", "redmeatturnip", "redmeatveg", "potpie", "redmeatapple", "redmeatbeautyberry", "redmeatblackberry", "redmeatblackcurrant", "redmeatblueberry", "redmeatbreadfruit", "redmeatcactusfruit,", "redmeatcherry", "redmeatcloudberry", "redmeatcranberry", "redmeatgooseberry", "redmeatguava", "redmeatkumquat", "redmeatlychee", "redmeatmango", "redmeatorange", "redmeatpeach", "redmeatpear", "redmeatpineapple", "redmeatplumnatal", "redmeatpomegranate", "redmeatraspberry", "redmeatredcurrant", "redmeatsaguaro", "redmeatstrawberry", "redmeatwhitecurrant", "redmeatfruit", "meatfruit", "cheesemeatmushroom", "cheesemeatveg", "meatfruitveg", "meatvegquiche", "meatmushroomquiche", "soypotpie", "nutmeatveg", "nutfruitmeatveg", "cheesemeatvegmushroom"]
     },
     "file": "saucealot:itemtypes/food/saucedmeat.json",
     "dependsOn": [
@@ -209,6 +195,33 @@
         }
       },
       "useFirepitModel": "Spit"
+    },
+    "file": "saucealot:itemtypes/food/saucedmeat.json",
+    "dependsOn": [
+      {
+        "modid": "butchering"
+      }
+    ]
+  },
+  {
+    "op": "addmerge",
+    "path": "/attributes/renderIngredientsByType",
+    "value": {
+      "*-primemeat-*": {
+        "@(saucealot:mushroomketchup-blacktrumpet|saucealot:mushroomketchup-elfinsaddle|saucealot:mushroomketchup-witchhat|saucealot:syrupglaze-blackberry|saucealot:syrupglaze-blackcurrant|saucealot:winereduction-blackberry|saucealot:winereduction-blackcurrant)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-black" } },
+        "@(saucealot:mushroomketchup-bluemeanie|saucealot:mushroomketchup-indigomilkcap|saucealot:syrupglaze-blueberry|saucealot:winereduction-blueberry)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-blue" } },
+        "@(saucealot:browngravy|saucealot:coloneltso|saucealot:mushroomketchup-almondmushroom|saucealot:mushroomketchup-bitterbolete|saucealot:mushroomketchup-bolete|saucealot:mushroomketchup-commonmorel|saucealot:mushroomketchup-dryadsaddle|saucealot:mushroomketchup-earthball|saucealot:mushroomketchup-funeralbell|saucealot:mushroomketchup-honeymushroom|saucealot:mushroomketchup-kingbolete|saucealot:mushroomketchup-libertycap|saucealot:mushroomketchup-shiitake|saucealot:mushroomketchup-tinderhoof|saucealot:mushroomketchup-wavycap|saucealot:syrupglaze-birch|saucealot:syrupglaze-maple)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-brown" } },
+        "@(expandedfoods:fishsauce|expandedfoods:soysauce|saucealot:bbq-.*|saucealot:syrupglaze-beautyberry|saucealot:syrupglaze-cherry|saucealot:syrupglaze-raspberry|saucealot:syrupglaze-strawberry|saucealot:winereduction-beautyberry|saucealot:winereduction-cherry|saucealot:winereduction-raspberry|saucealot:winereduction-strawberry)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-darkred" } },
+        "@(saucealot:queso|saucealot:spicyqueso|saucealot:syrupglaze-apple|saucealot:syrupglaze-gooseberry|saucealot:syrupglaze-honey|saucealot:syrupglaze-pear|saucealot:syrupglaze-pineapple|saucealot:winereduction-apple|saucealot:winereduction-pear|saucealot:winereduction-pineapple)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-gold" } },
+        "@(saucealot:mushroomketchup-paddystraw)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-gray" } },
+        "@(saucealot:mushroomketchup-greencrackedrussula)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-green" } },
+        "@(saucealot:mushroomketchup-chickenofthewoods|saucealot:mushroomketchup-deerear|saucealot:mushroomketchup-devilstooth|saucealot:mushroomketchup-foolsconecap|saucealot:mushroomketchup-jackolantern|saucealot:mushroomketchup-laughingjim|saucealot:mushroomketchup-lobster|saucealot:mushroomketchup-orangeoakbolete|saucealot:mushroomketchup-saffronmilkcap|saucealot:syrupglaze-cloudberry|saucealot:syrupglaze-kumquat|saucealot:syrupglaze-mango|saucealot:syrupglaze-orange|saucealot:syrupglaze-peach|saucealot:winereduction-cloudberry|saucealot:winereduction-mango|saucealot:winereduction-orange|saucealot:winereduction-peach)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-orange" } },
+        "@(saucealot:mushroomketchup-pinkbonnet|saucealot:mushroomketchup-pinkoyster|saucealot:syrupglaze-guava|saucealot:syrupglaze-saguaro|saucealot:winereduction-saguaro)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-pink" } },
+        "@(saucealot:mushroomketchup-violetwebcap)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-purple" } },
+        "@(saucealot:chilioil|saucealot:mushroomketchup-devilbolete|saucealot:mushroomketchup-flyagaric|saucealot:mushroomketchup-livermushroom|saucealot:mushroomketchup-redwinecap|saucealot:mushroomketchup-reishi|saucealot:mushroomketchup-sickener|saucealot:syrupglaze-cactusfruit|saucealot:syrupglaze-cranberry|saucealot:syrupglaze-plumnatal|saucealot:syrupglaze-pomegranate|saucealot:syrupglaze-redcurrant|saucealot:winereduction-cranberry|saucealot:winereduction-pomegranate|saucealot:winereduction-redcurrant)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-red" } },
+        "@(saucealot:mayo|saucealot:mushroomketchup-beardedtooth|saucealot:mushroomketchup-fieldmushroom|saucealot:mushroomketchup-puffball|saucealot:mushroomketchup-whiteoyster|saucealot:syrupglaze-breadfruit|saucealot:syrupglaze-lychee|saucealot:syrupglaze-whitecurrant|saucealot:tartar|saucealot:whitegravy|saucealot:winereduction-breadfruit|saucealot:winereduction-lychee|saucealot:winereduction-whitecurrant)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-white" } },
+        "@(saucealot:mushroomketchup-chanterelle|saucealot:mushroomketchup-deathcap|saucealot:mushroomketchup-goldcap|saucealot:mushroomketchup-golddropmilkcap)": { "shape": "saucealot:shapes/item/food/meat/primemeat.json", "textureMap": { "raw": "saucealot:item/food/bbqmeat/glaze/prime-{type}-yellow" } }
+      }
     },
     "file": "saucealot:itemtypes/food/saucedmeat.json",
     "dependsOn": [

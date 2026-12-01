@@ -8,6 +8,7 @@
 	"textureSizes": {
 	},
 	"textures": {
+		"raw": "item/food/bbqmeat/raw"
 	},
 	"elements": [
 		{

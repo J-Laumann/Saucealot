@@ -8,6 +8,7 @@
 	"textureSizes": {
 	},
 	"textures": {
+		"cooked": "item/food/bbqmeat/cooked"
 	},
 	"elements": [
 		{

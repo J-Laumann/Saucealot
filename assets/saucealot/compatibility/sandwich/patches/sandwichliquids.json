@@ -182,5 +182,79 @@
 			"litresPerLayer": 0.1
 		},
 		"side": "Server"
+	},
+	{
+		"op": "addmerge",
+		"file": "saucealot:itemtypes/liquid/chilioil.json",
+		"path": "/attributes/sandwich:whenOnSandwich",
+		"value": {
+			"shape": { "base": "sandwich:item/sandwich_ingredients_vanilla/liquid" },
+			"textures": {
+				"all": { "base": "game:block/liquid/dye/red", "alpha": 200 }
+			},
+			"size": 0.01025,
+			"rotate": true,
+			"rotation": { "avg": 1, "var": 1.2 },
+			"copyLastRotation": true,
+			"litresPerLayer": 0.1
+		},
+		"side": "Server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "addmerge",
+		"file": "saucealot:itemtypes/liquid/mayo.json",
+		"path": "/attributes/sandwich:whenOnSandwich",
+		"value": {
+			"shape": { "base": "sandwich:item/sandwich_ingredients_vanilla/liquid" },
+			"textures": {
+				"all": { "base": "game:block/food/dairy/milk", "alpha": 220 }
+			},
+			"size": 0.01025,
+			"rotate": true,
+			"rotation": { "avg": 1, "var": 1.2 },
+			"copyLastRotation": true,
+			"litresPerLayer": 0.1
+		},
+		"side": "Server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "addmerge",
+		"file": "saucealot:itemtypes/liquid/tartar.json",
+		"path": "/attributes/sandwich:whenOnSandwich",
+		"value": {
+			"shape": { "base": "sandwich:item/sandwich_ingredients_vanilla/liquid" },
+			"textures": {
+				"all": { "base": "game:block/food/dairy/milk", "alpha": 220 }
+			},
+			"size": 0.01025,
+			"rotate": true,
+			"rotation": { "avg": 1, "var": 1.2 },
+			"copyLastRotation": true,
+			"litresPerLayer": 0.1
+		},
+		"side": "Server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "addmerge",
+		"file": "saucealot:itemtypes/liquid/syrupglaze.json",
+		"path": "/attributes/sandwich:whenOnSandwich",
+		"value": {
+			"shape": { "base": "sandwich:item/sandwich_ingredients_vanilla/liquid" },
+			"texturesByType": {
+				"*-maple": { "all": { "base": "game:block/liquid/strongtannin", "alpha": 200 } },
+				"*-birch": { "all": { "base": "game:block/liquid/weaktannin", "alpha": 200 } },
+				"*-honey": { "all": { "base": "game:block/liquid/honey", "alpha": 200 } },
+				"*": { "all": { "base": "game:block/food/pie/fill-{type}", "alpha": 200 } }
+			},
+			"size": 0.01025,
+			"rotate": true,
+			"rotation": { "avg": 1, "var": 1.2 },
+			"copyLastRotation": true,
+			"litresPerLayer": 0.1
+		},
+		"side": "Server"
 	}
 ]
