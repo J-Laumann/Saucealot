@@ -1,0 +1,305 @@
+{
+	"code": "saucedbacon",
+	"class": "ExpandedFood",
+	"maxstacksize": 64,
+	"attributes": {
+		"displaycaseable": true,
+		"shelvable": true,
+		"handbook": { "groupBy": [ "saucedbacon-*" ] },
+		"foodTags": ["meat"],
+		"expandedNutritionProps": {
+			"baconbaconbacon:bacon-raw": { "satiety": 0, "foodcategory": "Protein" },
+			"baconbaconbacon:bacon-cured": { "satiety": 0, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
+			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:queso": { "satiety": 9, "foodcategory": "Dairy" },
+			"saucealot:spicyqueso": { "satiety": 10, "foodcategory": "Dairy" },
+			"saucealot:chilioil": { "satiety": 5, "foodcategory": "Protein" },
+			"saucealot:mayo": { "satiety": 7, "health": 0.025, "foodcategory": "Protein" },
+			"saucealot:tartar": { "satiety": 8, "health": 0.025, "foodcategory": "Protein" },
+			"expandedfoods:soysauce": { "satiety": 6.4, "health": 0.1, "foodcategory": "Protein" },
+			"expandedfoods:fishsauce": { "satiety": 5, "foodcategory": "Protein" },
+			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:syrupglaze-honey": { "satiety": 2.5, "foodcategory": "Fruit" },
+			"saucealot:syrupglaze-maple": { "satiety": 6, "foodcategory": "Fruit" },
+			"saucealot:syrupglaze-birch": { "satiety": 6, "foodcategory": "Fruit" },
+			"saucealot:syrupglaze-*": { "satiety": 7.5, "foodcategory": "Fruit" },
+			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
+			"saucealot:mushroomketchup-flyagaric": { "satiety": 6, "health": -0.65, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-earthball": { "satiety": 6, "health": -0.8, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-deathcap": { "satiety": 6, "health": -5, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-elfinsaddle": { "satiety": 6, "health": -0.7, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-jackolantern": { "satiety": 6, "health": -0.6, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-devilbolete": { "satiety": 6, "health": -1, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-bitterbolete": { "satiety": 6, "health": -0.1, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-devilstooth": { "satiety": 6, "health": -0.2, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-golddropmilkcap": { "satiety": 6, "health": -0.25, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-laughingjim": { "satiety": 6, "health": -1, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-foolsconecap": { "satiety": 6, "health": -2, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-sickener": { "satiety": 6, "health": -0.7, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-funeralbell": { "satiety": 6, "health": -4, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-pinkbonnet": { "satiety": 6, "health": -1, "foodcategory": "Vegetable" },
+			"saucealot:mushroomketchup-*": { "satiety": 6, "foodcategory": "Vegetable" }
+		},
+		"renderIngredientsByType": {
+		"saucedbacon-raw": {
+			"@(saucealot:mushroomketchup-blacktrumpet|saucealot:mushroomketchup-elfinsaddle|saucealot:mushroomketchup-witchhat|saucealot:syrupglaze-blackberry|saucealot:syrupglaze-blackcurrant|saucealot:winereduction-blackberry|saucealot:winereduction-blackcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-black" } },
+			"@(saucealot:mushroomketchup-bluemeanie|saucealot:mushroomketchup-indigomilkcap|saucealot:syrupglaze-blueberry|saucealot:winereduction-blueberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-blue" } },
+			"@(saucealot:browngravy|saucealot:coloneltso|saucealot:mushroomketchup-almondmushroom|saucealot:mushroomketchup-bitterbolete|saucealot:mushroomketchup-bolete|saucealot:mushroomketchup-commonmorel|saucealot:mushroomketchup-dryadsaddle|saucealot:mushroomketchup-earthball|saucealot:mushroomketchup-funeralbell|saucealot:mushroomketchup-honeymushroom|saucealot:mushroomketchup-kingbolete|saucealot:mushroomketchup-libertycap|saucealot:mushroomketchup-shiitake|saucealot:mushroomketchup-tinderhoof|saucealot:mushroomketchup-wavycap|saucealot:syrupglaze-birch|saucealot:syrupglaze-maple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-brown" } },
+			"@(expandedfoods:fishsauce|expandedfoods:soysauce|saucealot:bbq-.*|saucealot:syrupglaze-beautyberry|saucealot:syrupglaze-cherry|saucealot:syrupglaze-raspberry|saucealot:syrupglaze-strawberry|saucealot:winereduction-beautyberry|saucealot:winereduction-cherry|saucealot:winereduction-raspberry|saucealot:winereduction-strawberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-darkred" } },
+			"@(saucealot:queso|saucealot:spicyqueso|saucealot:syrupglaze-apple|saucealot:syrupglaze-gooseberry|saucealot:syrupglaze-honey|saucealot:syrupglaze-pear|saucealot:syrupglaze-pineapple|saucealot:winereduction-apple|saucealot:winereduction-pear|saucealot:winereduction-pineapple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-gold" } },
+			"@(saucealot:mushroomketchup-paddystraw)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-gray" } },
+			"@(saucealot:mushroomketchup-greencrackedrussula)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-green" } },
+			"@(saucealot:mushroomketchup-chickenofthewoods|saucealot:mushroomketchup-deerear|saucealot:mushroomketchup-devilstooth|saucealot:mushroomketchup-foolsconecap|saucealot:mushroomketchup-jackolantern|saucealot:mushroomketchup-laughingjim|saucealot:mushroomketchup-lobster|saucealot:mushroomketchup-orangeoakbolete|saucealot:mushroomketchup-saffronmilkcap|saucealot:syrupglaze-cloudberry|saucealot:syrupglaze-kumquat|saucealot:syrupglaze-mango|saucealot:syrupglaze-orange|saucealot:syrupglaze-peach|saucealot:winereduction-cloudberry|saucealot:winereduction-mango|saucealot:winereduction-orange|saucealot:winereduction-peach)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-orange" } },
+			"@(saucealot:mushroomketchup-pinkbonnet|saucealot:mushroomketchup-pinkoyster|saucealot:syrupglaze-guava|saucealot:syrupglaze-saguaro|saucealot:winereduction-saguaro)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-pink" } },
+			"@(saucealot:mushroomketchup-violetwebcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-purple" } },
+			"@(saucealot:chilioil|saucealot:mushroomketchup-devilbolete|saucealot:mushroomketchup-flyagaric|saucealot:mushroomketchup-livermushroom|saucealot:mushroomketchup-redwinecap|saucealot:mushroomketchup-reishi|saucealot:mushroomketchup-sickener|saucealot:syrupglaze-cactusfruit|saucealot:syrupglaze-cranberry|saucealot:syrupglaze-plumnatal|saucealot:syrupglaze-pomegranate|saucealot:syrupglaze-redcurrant|saucealot:winereduction-cranberry|saucealot:winereduction-pomegranate|saucealot:winereduction-redcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-red" } },
+			"@(saucealot:mayo|saucealot:mushroomketchup-beardedtooth|saucealot:mushroomketchup-fieldmushroom|saucealot:mushroomketchup-puffball|saucealot:mushroomketchup-whiteoyster|saucealot:syrupglaze-breadfruit|saucealot:syrupglaze-lychee|saucealot:syrupglaze-whitecurrant|saucealot:tartar|saucealot:whitegravy|saucealot:winereduction-breadfruit|saucealot:winereduction-lychee|saucealot:winereduction-whitecurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-white" } },
+			"@(saucealot:mushroomketchup-chanterelle|saucealot:mushroomketchup-deathcap|saucealot:mushroomketchup-goldcap|saucealot:mushroomketchup-golddropmilkcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-yellow" } }
+		},
+		"saucedbacon-cured": {
+			"@(saucealot:mushroomketchup-blacktrumpet|saucealot:mushroomketchup-elfinsaddle|saucealot:mushroomketchup-witchhat|saucealot:syrupglaze-blackberry|saucealot:syrupglaze-blackcurrant|saucealot:winereduction-blackberry|saucealot:winereduction-blackcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-black" } },
+			"@(saucealot:mushroomketchup-bluemeanie|saucealot:mushroomketchup-indigomilkcap|saucealot:syrupglaze-blueberry|saucealot:winereduction-blueberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-blue" } },
+			"@(saucealot:browngravy|saucealot:coloneltso|saucealot:mushroomketchup-almondmushroom|saucealot:mushroomketchup-bitterbolete|saucealot:mushroomketchup-bolete|saucealot:mushroomketchup-commonmorel|saucealot:mushroomketchup-dryadsaddle|saucealot:mushroomketchup-earthball|saucealot:mushroomketchup-funeralbell|saucealot:mushroomketchup-honeymushroom|saucealot:mushroomketchup-kingbolete|saucealot:mushroomketchup-libertycap|saucealot:mushroomketchup-shiitake|saucealot:mushroomketchup-tinderhoof|saucealot:mushroomketchup-wavycap|saucealot:syrupglaze-birch|saucealot:syrupglaze-maple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-brown" } },
+			"@(expandedfoods:fishsauce|expandedfoods:soysauce|saucealot:bbq-.*|saucealot:syrupglaze-beautyberry|saucealot:syrupglaze-cherry|saucealot:syrupglaze-raspberry|saucealot:syrupglaze-strawberry|saucealot:winereduction-beautyberry|saucealot:winereduction-cherry|saucealot:winereduction-raspberry|saucealot:winereduction-strawberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-darkred" } },
+			"@(saucealot:queso|saucealot:spicyqueso|saucealot:syrupglaze-apple|saucealot:syrupglaze-gooseberry|saucealot:syrupglaze-honey|saucealot:syrupglaze-pear|saucealot:syrupglaze-pineapple|saucealot:winereduction-apple|saucealot:winereduction-pear|saucealot:winereduction-pineapple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-gold" } },
+			"@(saucealot:mushroomketchup-paddystraw)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-gray" } },
+			"@(saucealot:mushroomketchup-greencrackedrussula)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-green" } },
+			"@(saucealot:mushroomketchup-chickenofthewoods|saucealot:mushroomketchup-deerear|saucealot:mushroomketchup-devilstooth|saucealot:mushroomketchup-foolsconecap|saucealot:mushroomketchup-jackolantern|saucealot:mushroomketchup-laughingjim|saucealot:mushroomketchup-lobster|saucealot:mushroomketchup-orangeoakbolete|saucealot:mushroomketchup-saffronmilkcap|saucealot:syrupglaze-cloudberry|saucealot:syrupglaze-kumquat|saucealot:syrupglaze-mango|saucealot:syrupglaze-orange|saucealot:syrupglaze-peach|saucealot:winereduction-cloudberry|saucealot:winereduction-mango|saucealot:winereduction-orange|saucealot:winereduction-peach)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-orange" } },
+			"@(saucealot:mushroomketchup-pinkbonnet|saucealot:mushroomketchup-pinkoyster|saucealot:syrupglaze-guava|saucealot:syrupglaze-saguaro|saucealot:winereduction-saguaro)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-pink" } },
+			"@(saucealot:mushroomketchup-violetwebcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-purple" } },
+			"@(saucealot:chilioil|saucealot:mushroomketchup-devilbolete|saucealot:mushroomketchup-flyagaric|saucealot:mushroomketchup-livermushroom|saucealot:mushroomketchup-redwinecap|saucealot:mushroomketchup-reishi|saucealot:mushroomketchup-sickener|saucealot:syrupglaze-cactusfruit|saucealot:syrupglaze-cranberry|saucealot:syrupglaze-plumnatal|saucealot:syrupglaze-pomegranate|saucealot:syrupglaze-redcurrant|saucealot:winereduction-cranberry|saucealot:winereduction-pomegranate|saucealot:winereduction-redcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-red" } },
+			"@(saucealot:mayo|saucealot:mushroomketchup-beardedtooth|saucealot:mushroomketchup-fieldmushroom|saucealot:mushroomketchup-puffball|saucealot:mushroomketchup-whiteoyster|saucealot:syrupglaze-breadfruit|saucealot:syrupglaze-lychee|saucealot:syrupglaze-whitecurrant|saucealot:tartar|saucealot:whitegravy|saucealot:winereduction-breadfruit|saucealot:winereduction-lychee|saucealot:winereduction-whitecurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-white" } },
+			"@(saucealot:mushroomketchup-chanterelle|saucealot:mushroomketchup-deathcap|saucealot:mushroomketchup-goldcap|saucealot:mushroomketchup-golddropmilkcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/raw-yellow" } }
+		},
+		"saucedbacon-cooked": {
+			"@(saucealot:mushroomketchup-blacktrumpet|saucealot:mushroomketchup-elfinsaddle|saucealot:mushroomketchup-witchhat|saucealot:syrupglaze-blackberry|saucealot:syrupglaze-blackcurrant|saucealot:winereduction-blackberry|saucealot:winereduction-blackcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-black" } },
+			"@(saucealot:mushroomketchup-bluemeanie|saucealot:mushroomketchup-indigomilkcap|saucealot:syrupglaze-blueberry|saucealot:winereduction-blueberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-blue" } },
+			"@(saucealot:browngravy|saucealot:coloneltso|saucealot:mushroomketchup-almondmushroom|saucealot:mushroomketchup-bitterbolete|saucealot:mushroomketchup-bolete|saucealot:mushroomketchup-commonmorel|saucealot:mushroomketchup-dryadsaddle|saucealot:mushroomketchup-earthball|saucealot:mushroomketchup-funeralbell|saucealot:mushroomketchup-honeymushroom|saucealot:mushroomketchup-kingbolete|saucealot:mushroomketchup-libertycap|saucealot:mushroomketchup-shiitake|saucealot:mushroomketchup-tinderhoof|saucealot:mushroomketchup-wavycap|saucealot:syrupglaze-birch|saucealot:syrupglaze-maple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-brown" } },
+			"@(expandedfoods:fishsauce|expandedfoods:soysauce|saucealot:bbq-.*|saucealot:syrupglaze-beautyberry|saucealot:syrupglaze-cherry|saucealot:syrupglaze-raspberry|saucealot:syrupglaze-strawberry|saucealot:winereduction-beautyberry|saucealot:winereduction-cherry|saucealot:winereduction-raspberry|saucealot:winereduction-strawberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-darkred" } },
+			"@(saucealot:queso|saucealot:spicyqueso|saucealot:syrupglaze-apple|saucealot:syrupglaze-gooseberry|saucealot:syrupglaze-honey|saucealot:syrupglaze-pear|saucealot:syrupglaze-pineapple|saucealot:winereduction-apple|saucealot:winereduction-pear|saucealot:winereduction-pineapple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-gold" } },
+			"@(saucealot:mushroomketchup-paddystraw)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-gray" } },
+			"@(saucealot:mushroomketchup-greencrackedrussula)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-green" } },
+			"@(saucealot:mushroomketchup-chickenofthewoods|saucealot:mushroomketchup-deerear|saucealot:mushroomketchup-devilstooth|saucealot:mushroomketchup-foolsconecap|saucealot:mushroomketchup-jackolantern|saucealot:mushroomketchup-laughingjim|saucealot:mushroomketchup-lobster|saucealot:mushroomketchup-orangeoakbolete|saucealot:mushroomketchup-saffronmilkcap|saucealot:syrupglaze-cloudberry|saucealot:syrupglaze-kumquat|saucealot:syrupglaze-mango|saucealot:syrupglaze-orange|saucealot:syrupglaze-peach|saucealot:winereduction-cloudberry|saucealot:winereduction-mango|saucealot:winereduction-orange|saucealot:winereduction-peach)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-orange" } },
+			"@(saucealot:mushroomketchup-pinkbonnet|saucealot:mushroomketchup-pinkoyster|saucealot:syrupglaze-guava|saucealot:syrupglaze-saguaro|saucealot:winereduction-saguaro)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-pink" } },
+			"@(saucealot:mushroomketchup-violetwebcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-purple" } },
+			"@(saucealot:chilioil|saucealot:mushroomketchup-devilbolete|saucealot:mushroomketchup-flyagaric|saucealot:mushroomketchup-livermushroom|saucealot:mushroomketchup-redwinecap|saucealot:mushroomketchup-reishi|saucealot:mushroomketchup-sickener|saucealot:syrupglaze-cactusfruit|saucealot:syrupglaze-cranberry|saucealot:syrupglaze-plumnatal|saucealot:syrupglaze-pomegranate|saucealot:syrupglaze-redcurrant|saucealot:winereduction-cranberry|saucealot:winereduction-pomegranate|saucealot:winereduction-redcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-red" } },
+			"@(saucealot:mayo|saucealot:mushroomketchup-beardedtooth|saucealot:mushroomketchup-fieldmushroom|saucealot:mushroomketchup-puffball|saucealot:mushroomketchup-whiteoyster|saucealot:syrupglaze-breadfruit|saucealot:syrupglaze-lychee|saucealot:syrupglaze-whitecurrant|saucealot:tartar|saucealot:whitegravy|saucealot:winereduction-breadfruit|saucealot:winereduction-lychee|saucealot:winereduction-whitecurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-white" } },
+			"@(saucealot:mushroomketchup-chanterelle|saucealot:mushroomketchup-deathcap|saucealot:mushroomketchup-goldcap|saucealot:mushroomketchup-golddropmilkcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-yellow" } }
+		},
+		"saucedbacon-cookedcured": {
+			"@(saucealot:mushroomketchup-blacktrumpet|saucealot:mushroomketchup-elfinsaddle|saucealot:mushroomketchup-witchhat|saucealot:syrupglaze-blackberry|saucealot:syrupglaze-blackcurrant|saucealot:winereduction-blackberry|saucealot:winereduction-blackcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-black" } },
+			"@(saucealot:mushroomketchup-bluemeanie|saucealot:mushroomketchup-indigomilkcap|saucealot:syrupglaze-blueberry|saucealot:winereduction-blueberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-blue" } },
+			"@(saucealot:browngravy|saucealot:coloneltso|saucealot:mushroomketchup-almondmushroom|saucealot:mushroomketchup-bitterbolete|saucealot:mushroomketchup-bolete|saucealot:mushroomketchup-commonmorel|saucealot:mushroomketchup-dryadsaddle|saucealot:mushroomketchup-earthball|saucealot:mushroomketchup-funeralbell|saucealot:mushroomketchup-honeymushroom|saucealot:mushroomketchup-kingbolete|saucealot:mushroomketchup-libertycap|saucealot:mushroomketchup-shiitake|saucealot:mushroomketchup-tinderhoof|saucealot:mushroomketchup-wavycap|saucealot:syrupglaze-birch|saucealot:syrupglaze-maple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-brown" } },
+			"@(expandedfoods:fishsauce|expandedfoods:soysauce|saucealot:bbq-.*|saucealot:syrupglaze-beautyberry|saucealot:syrupglaze-cherry|saucealot:syrupglaze-raspberry|saucealot:syrupglaze-strawberry|saucealot:winereduction-beautyberry|saucealot:winereduction-cherry|saucealot:winereduction-raspberry|saucealot:winereduction-strawberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-darkred" } },
+			"@(saucealot:queso|saucealot:spicyqueso|saucealot:syrupglaze-apple|saucealot:syrupglaze-gooseberry|saucealot:syrupglaze-honey|saucealot:syrupglaze-pear|saucealot:syrupglaze-pineapple|saucealot:winereduction-apple|saucealot:winereduction-pear|saucealot:winereduction-pineapple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-gold" } },
+			"@(saucealot:mushroomketchup-paddystraw)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-gray" } },
+			"@(saucealot:mushroomketchup-greencrackedrussula)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-green" } },
+			"@(saucealot:mushroomketchup-chickenofthewoods|saucealot:mushroomketchup-deerear|saucealot:mushroomketchup-devilstooth|saucealot:mushroomketchup-foolsconecap|saucealot:mushroomketchup-jackolantern|saucealot:mushroomketchup-laughingjim|saucealot:mushroomketchup-lobster|saucealot:mushroomketchup-orangeoakbolete|saucealot:mushroomketchup-saffronmilkcap|saucealot:syrupglaze-cloudberry|saucealot:syrupglaze-kumquat|saucealot:syrupglaze-mango|saucealot:syrupglaze-orange|saucealot:syrupglaze-peach|saucealot:winereduction-cloudberry|saucealot:winereduction-mango|saucealot:winereduction-orange|saucealot:winereduction-peach)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-orange" } },
+			"@(saucealot:mushroomketchup-pinkbonnet|saucealot:mushroomketchup-pinkoyster|saucealot:syrupglaze-guava|saucealot:syrupglaze-saguaro|saucealot:winereduction-saguaro)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-pink" } },
+			"@(saucealot:mushroomketchup-violetwebcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-purple" } },
+			"@(saucealot:chilioil|saucealot:mushroomketchup-devilbolete|saucealot:mushroomketchup-flyagaric|saucealot:mushroomketchup-livermushroom|saucealot:mushroomketchup-redwinecap|saucealot:mushroomketchup-reishi|saucealot:mushroomketchup-sickener|saucealot:syrupglaze-cactusfruit|saucealot:syrupglaze-cranberry|saucealot:syrupglaze-plumnatal|saucealot:syrupglaze-pomegranate|saucealot:syrupglaze-redcurrant|saucealot:winereduction-cranberry|saucealot:winereduction-pomegranate|saucealot:winereduction-redcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-red" } },
+			"@(saucealot:mayo|saucealot:mushroomketchup-beardedtooth|saucealot:mushroomketchup-fieldmushroom|saucealot:mushroomketchup-puffball|saucealot:mushroomketchup-whiteoyster|saucealot:syrupglaze-breadfruit|saucealot:syrupglaze-lychee|saucealot:syrupglaze-whitecurrant|saucealot:tartar|saucealot:whitegravy|saucealot:winereduction-breadfruit|saucealot:winereduction-lychee|saucealot:winereduction-whitecurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-white" } },
+			"@(saucealot:mushroomketchup-chanterelle|saucealot:mushroomketchup-deathcap|saucealot:mushroomketchup-goldcap|saucealot:mushroomketchup-golddropmilkcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cooked-yellow" } }
+		},
+		"saucedbacon-crispy": {
+			"@(saucealot:mushroomketchup-blacktrumpet|saucealot:mushroomketchup-elfinsaddle|saucealot:mushroomketchup-witchhat|saucealot:syrupglaze-blackberry|saucealot:syrupglaze-blackcurrant|saucealot:winereduction-blackberry|saucealot:winereduction-blackcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-black" } },
+			"@(saucealot:mushroomketchup-bluemeanie|saucealot:mushroomketchup-indigomilkcap|saucealot:syrupglaze-blueberry|saucealot:winereduction-blueberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-blue" } },
+			"@(saucealot:browngravy|saucealot:coloneltso|saucealot:mushroomketchup-almondmushroom|saucealot:mushroomketchup-bitterbolete|saucealot:mushroomketchup-bolete|saucealot:mushroomketchup-commonmorel|saucealot:mushroomketchup-dryadsaddle|saucealot:mushroomketchup-earthball|saucealot:mushroomketchup-funeralbell|saucealot:mushroomketchup-honeymushroom|saucealot:mushroomketchup-kingbolete|saucealot:mushroomketchup-libertycap|saucealot:mushroomketchup-shiitake|saucealot:mushroomketchup-tinderhoof|saucealot:mushroomketchup-wavycap|saucealot:syrupglaze-birch|saucealot:syrupglaze-maple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-brown" } },
+			"@(expandedfoods:fishsauce|expandedfoods:soysauce|saucealot:bbq-.*|saucealot:syrupglaze-beautyberry|saucealot:syrupglaze-cherry|saucealot:syrupglaze-raspberry|saucealot:syrupglaze-strawberry|saucealot:winereduction-beautyberry|saucealot:winereduction-cherry|saucealot:winereduction-raspberry|saucealot:winereduction-strawberry)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-darkred" } },
+			"@(saucealot:queso|saucealot:spicyqueso|saucealot:syrupglaze-apple|saucealot:syrupglaze-gooseberry|saucealot:syrupglaze-honey|saucealot:syrupglaze-pear|saucealot:syrupglaze-pineapple|saucealot:winereduction-apple|saucealot:winereduction-pear|saucealot:winereduction-pineapple)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-gold" } },
+			"@(saucealot:mushroomketchup-paddystraw)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-gray" } },
+			"@(saucealot:mushroomketchup-greencrackedrussula)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-green" } },
+			"@(saucealot:mushroomketchup-chickenofthewoods|saucealot:mushroomketchup-deerear|saucealot:mushroomketchup-devilstooth|saucealot:mushroomketchup-foolsconecap|saucealot:mushroomketchup-jackolantern|saucealot:mushroomketchup-laughingjim|saucealot:mushroomketchup-lobster|saucealot:mushroomketchup-orangeoakbolete|saucealot:mushroomketchup-saffronmilkcap|saucealot:syrupglaze-cloudberry|saucealot:syrupglaze-kumquat|saucealot:syrupglaze-mango|saucealot:syrupglaze-orange|saucealot:syrupglaze-peach|saucealot:winereduction-cloudberry|saucealot:winereduction-mango|saucealot:winereduction-orange|saucealot:winereduction-peach)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-orange" } },
+			"@(saucealot:mushroomketchup-pinkbonnet|saucealot:mushroomketchup-pinkoyster|saucealot:syrupglaze-guava|saucealot:syrupglaze-saguaro|saucealot:winereduction-saguaro)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-pink" } },
+			"@(saucealot:mushroomketchup-violetwebcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-purple" } },
+			"@(saucealot:chilioil|saucealot:mushroomketchup-devilbolete|saucealot:mushroomketchup-flyagaric|saucealot:mushroomketchup-livermushroom|saucealot:mushroomketchup-redwinecap|saucealot:mushroomketchup-reishi|saucealot:mushroomketchup-sickener|saucealot:syrupglaze-cactusfruit|saucealot:syrupglaze-cranberry|saucealot:syrupglaze-plumnatal|saucealot:syrupglaze-pomegranate|saucealot:syrupglaze-redcurrant|saucealot:winereduction-cranberry|saucealot:winereduction-pomegranate|saucealot:winereduction-redcurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-red" } },
+			"@(saucealot:mayo|saucealot:mushroomketchup-beardedtooth|saucealot:mushroomketchup-fieldmushroom|saucealot:mushroomketchup-puffball|saucealot:mushroomketchup-whiteoyster|saucealot:syrupglaze-breadfruit|saucealot:syrupglaze-lychee|saucealot:syrupglaze-whitecurrant|saucealot:tartar|saucealot:whitegravy|saucealot:winereduction-breadfruit|saucealot:winereduction-lychee|saucealot:winereduction-whitecurrant)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-white" } },
+			"@(saucealot:mushroomketchup-chanterelle|saucealot:mushroomketchup-deathcap|saucealot:mushroomketchup-goldcap|saucealot:mushroomketchup-golddropmilkcap)": { "shape": "baconbaconbacon:shapes/item/bacon.json", "textureMap": { "meat": "saucealot:item/food/bbqmeat/glaze/cookedcharred-yellow" } }
+		}
+	},
+		"nutritionPropsWhenInMealByType": {
+			"saucedbacon-raw": { "satiety": 200, "foodcategory": "Protein" },
+			"saucedbacon-cooked": { "satiety": 200, "foodcategory": "Protein" },
+			"saucedbacon-crispy": { "satiety": 175, "foodcategory": "Protein" },
+			"saucedbacon-cured": { "satiety": 150, "foodcategory": "Protein" },
+			"saucedbacon-cookedcured": { "satiety": 250, "foodcategory": "Protein" }
+		},
+		"bakingPropertiesByType": {
+			"saucedbacon-raw": {
+				"temp": 170,
+				"levelFrom": 0.0,
+				"levelTo": 0.25,
+				"startScaleY": 2,
+				"endScaleY": 1,
+				"resultCode": "saucealot:saucedbacon-cooked"
+			},
+			"saucedbacon-cooked": {
+				"temp": 170,
+				"levelFrom": 0.25,
+				"levelTo": 0.5,
+				"startScaleY": 1,
+				"endScaleY": 0.75,
+				"initialCode": "saucealot:saucedbacon-raw",
+				"resultCode": "saucealot:saucedbacon-crispy"
+			},
+			"saucedbacon-crispy": {
+				"temp": 170,
+				"levelFrom": 0.5,
+				"levelTo": 1.0,
+				"startScaleY": 0.75,
+				"endScaleY": 0.5,
+				"initialCode": "saucealot:saucedbacon-cooked"
+			},
+			"saucedbacon-cured": {
+				"temp": 170,
+				"levelFrom": 0.0,
+				"levelTo": 0.5,
+				"startScaleY": 2,
+				"endScaleY": 1,
+				"resultCode": "saucealot:saucedbacon-cookedcured"
+			},
+			"saucedbacon-cookedcured": {
+				"temp": 170,
+				"levelFrom": 0.5,
+				"levelTo": 1.0,
+				"startScaleY": 1,
+				"endScaleY": 0.9,
+				"initialCode": "saucealot:saucedbacon-cured"
+			}
+		},
+		"inPiePropertiesByType": {
+			"saucedbacon-raw": { "texture": "baconbaconbacon:block/food/pie/fill-bacon", "partType": "Filling" }
+		},
+		"inFirePitProps": {
+			"transform": {
+				"translation": { "x": 0.48, "y": 0.28, "z": 0.47 },
+				"rotation": { "x": -90, "y": 0, "z": -220 },
+				"origin": { "x": 0.03, "y": 0, "z": 0.02 },
+				"scale": 0.4
+			},
+			"useFirepitModel": "Spit"
+		},
+		"onDisplayTransform": {
+			"translation": { "x": 0.5, "y": 0, "z": 0.55 },
+			"rotation": { "x": 0, "y": 122, "z": 0 },
+			"origin": { "x": 0, "y": 0, "z": 0 },
+			"scale": 0.36
+		},
+		"onShelfTransform": {
+			"translation": { "x": 0.5, "y": 0, "z": 0.5 },
+			"rotation": { "x": 0, "y": -41, "z": 0 },
+			"origin": { "x": 0, "y": 0, "z": 0 },
+			"scale": 0.5
+		},
+		"groundStorageTransform": {
+			"translation": { "x": 0.48, "y": 0, "z": 0.46 },
+			"rotation": { "x": 0, "y": -36, "z": 0 },
+			"origin": { "x": 0, "y": 0, "z": 0 },
+			"scale": 0.47
+		}
+	},
+	"variantgroups": [
+		{ "code": "type", "states": ["raw", "cooked", "crispy", "cured", "cookedcured"] }
+	],
+	"shapeByType": {
+		"*": { "base": "baconbaconbacon:item/bacon" }
+	},
+	"texturesByType": {
+		"saucedbacon-raw": { "meat": { "base": "baconbaconbacon:item/raw-bacon" } },
+		"saucedbacon-cooked": { "meat": { "base": "baconbaconbacon:item/cooked-bacon" } },
+		"saucedbacon-crispy": { "meat": { "base": "baconbaconbacon:item/crispy-bacon" } },
+		"saucedbacon-cured": { "meat": { "base": "baconbaconbacon:item/cured-bacon" } },
+		"saucedbacon-cookedcured": { "meat": { "base": "baconbaconbacon:item/cookedcured-bacon" } }
+	},
+	"nutritionPropsByType": {
+		"saucedbacon-cooked": { "satiety": 200, "foodcategory": "Protein" },
+		"saucedbacon-crispy": { "satiety": 175, "foodcategory": "Protein" },
+		"saucedbacon-cured": { "satiety": 150, "foodcategory": "Protein" },
+		"saucedbacon-cookedcured": { "satiety": 250, "foodcategory": "Protein" }
+	},
+	"transitionablePropsByType": {
+		"saucedbacon-raw": [{
+			"type": "Perish",
+			"freshHours": { "avg": 24 },
+			"transitionHours": { "avg": 12 },
+			"transitionedStack": { "type": "item", "code": "game:rot" },
+			"transitionRatio": 1
+		}],
+		"saucedbacon-cooked": [{
+			"type": "Perish",
+			"freshHours": { "avg": 72 },
+			"transitionHours": { "avg": 24 },
+			"transitionedStack": { "type": "item", "code": "game:rot" },
+			"transitionRatio": 1
+		}],
+		"saucedbacon-crispy": [{
+			"type": "Perish",
+			"freshHours": { "avg": 120 },
+			"transitionHours": { "avg": 48 },
+			"transitionedStack": { "type": "item", "code": "game:rot" },
+			"transitionRatio": 1
+		}],
+		"saucedbacon-cured": [{
+			"type": "Perish",
+			"freshHours": { "avg": 7200 },
+			"transitionHours": { "avg": 3600 },
+			"transitionedStack": { "type": "item", "code": "game:rot" },
+			"transitionRatio": 1
+		}],
+		"saucedbacon-cookedcured": [{
+			"type": "Perish",
+			"freshHours": { "avg": 200 },
+			"transitionHours": { "avg": 36 },
+			"transitionedStack": { "type": "item", "code": "game:rot" },
+			"transitionRatio": 1
+		}]
+	},
+	"combustiblePropsByType": {
+		"saucedbacon-raw": {
+			"meltingPoint": 170,
+			"meltingDuration": 25,
+			"smeltedRatio": 1,
+			"smeltingType": "cook",
+			"smeltedStack": { "type": "item", "code": "saucealot:saucedbacon-cooked" },
+			"requiresContainer": false
+		},
+		"saucedbacon-cooked": {
+			"meltingPoint": 170,
+			"meltingDuration": 25,
+			"smeltedRatio": 1,
+			"smeltingType": "cook",
+			"smeltedStack": { "type": "item", "code": "saucealot:saucedbacon-crispy" },
+			"requiresContainer": false
+		},
+		"saucedbacon-cured": {
+			"meltingPoint": 170,
+			"meltingDuration": 25,
+			"smeltedRatio": 1,
+			"smeltingType": "cook",
+			"smeltedStack": { "type": "item", "code": "saucealot:saucedbacon-cookedcured" },
+			"requiresContainer": false
+		}
+	},
+	"creativeinventory": { "general": ["*"], "items": ["*"], "saucealot": ["*"] },
+	"materialDensity": 600,
+	"guiTransform": {
+		"translation": { "x": 0, "y": 0, "z": 0 },
+		"rotation": { "x": -89, "y": 41, "z": 33 },
+		"origin": { "x": 0, "y": 0, "z": 0 },
+		"scale": 1.46
+	},
+	"groundTransform": {
+		"translation": { "x": 0, "y": 0, "z": 0 },
+		"rotation": { "x": 0, "y": 0, "z": 0 },
+		"origin": { "x": 0, "y": 0, "z": 0 },
+		"scale": 3.4
+	},
+	"tpHandTransform": {
+		"translation": { "x": -0.6, "y": 0, "z": 0 },
+		"rotation": { "x": 90, "y": 100, "z": 0 },
+		"origin": { "x": 0, "y": 0, "z": 0 },
+		"scale": 0.4
+	}
+}

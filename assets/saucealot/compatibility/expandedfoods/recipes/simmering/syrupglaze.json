@@ -20,7 +20,7 @@
 				"code": "expandedfoods:fruitsyrupportion-*",
 				"quantity": 10,
 				"name": "type",
-				"skipVariants": ["pinkapple", "redapple", "yellowapple", "olive"]
+				"skipVariants": ["pinkapple", "redapple", "yellowapple", "olive", "plumnatal", "guava", "gooseberry", "kumquat", "cactusfruit"]
 			},
 			{ "type": "item", "code": "game:vinegarportion", "quantity": 10 }
 		],

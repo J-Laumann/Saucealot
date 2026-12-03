@@ -30,7 +30,7 @@
 	{
 		"op": "add",
 		"path": "/skipVariants",
-		"value": ["*-pinkapple", "*-redapple", "*-yellowapple", "*-olive"],
+		"value": ["*-pinkapple", "*-redapple", "*-yellowapple", "*-olive", "*-plumnatal", "*-guava", "*-gooseberry", "*-kumquat", "*-cactusfruit"],
 		"file": "saucealot:itemtypes/liquid/syrupglaze.json",
 		"dependsOn": [{ "modid": "expandedfoods" }]
 	}

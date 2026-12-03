@@ -1,0 +1,116 @@
+[
+	{
+		"ingredients": [
+			{
+				"inputs": [
+					{ "type": "item", "code": "saucealot:bbq-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:winereduction-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:mushroomketchup-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:coloneltso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:whitegravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:browngravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:queso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:spicyqueso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:syrupglaze-*", "quantity": 10 }
+				]
+			},
+			{ "inputs": [{ "type": "item", "code": "baconbaconbacon:baconwrappedmeat-redmeat-raw", "quantity": 1 }] }
+		],
+		"output": { "type": "item", "code": "saucealot:saucedbaconwrapped-redmeat-raw", "stackSize": 1 }
+	},
+	{
+		"ingredients": [
+			{
+				"inputs": [
+					{ "type": "item", "code": "saucealot:bbq-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:winereduction-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:mushroomketchup-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:coloneltso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:whitegravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:browngravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:queso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:spicyqueso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:syrupglaze-*", "quantity": 10 }
+				]
+			},
+			{ "inputs": [{ "type": "item", "code": "baconbaconbacon:baconwrappedmeat-bushmeat-raw", "quantity": 1 }] }
+		],
+		"output": { "type": "item", "code": "saucealot:saucedbaconwrapped-bushmeat-raw", "stackSize": 1 }
+	},
+	{
+		"ingredients": [
+			{
+				"inputs": [
+					{ "type": "item", "code": "saucealot:bbq-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:winereduction-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:mushroomketchup-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:coloneltso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:whitegravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:browngravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:queso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:spicyqueso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:syrupglaze-*", "quantity": 10 }
+				]
+			},
+			{ "inputs": [{ "type": "item", "code": "baconbaconbacon:baconwrappedmeat-poultry-raw", "quantity": 1 }] }
+		],
+		"output": { "type": "item", "code": "saucealot:saucedbaconwrapped-poultry-raw", "stackSize": 1 }
+	},
+	{
+		"ingredients": [
+			{
+				"inputs": [
+					{ "type": "item", "code": "saucealot:bbq-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:winereduction-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:mushroomketchup-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:coloneltso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:whitegravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:browngravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:queso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:spicyqueso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:syrupglaze-*", "quantity": 10 }
+				]
+			},
+			{ "inputs": [{ "type": "item", "code": "baconbaconbacon:baconwrappedmeat-redmeat-cured", "quantity": 1 }] }
+		],
+		"output": { "type": "item", "code": "saucealot:saucedbaconwrapped-redmeat-cured", "stackSize": 1 }
+	},
+	{
+		"ingredients": [
+			{
+				"inputs": [
+					{ "type": "item", "code": "saucealot:bbq-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:winereduction-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:mushroomketchup-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:coloneltso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:whitegravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:browngravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:queso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:spicyqueso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:syrupglaze-*", "quantity": 10 }
+				]
+			},
+			{ "inputs": [{ "type": "item", "code": "baconbaconbacon:baconwrappedmeat-bushmeat-cured", "quantity": 1 }] }
+		],
+		"output": { "type": "item", "code": "saucealot:saucedbaconwrapped-bushmeat-cured", "stackSize": 1 }
+	},
+	{
+		"ingredients": [
+			{
+				"inputs": [
+					{ "type": "item", "code": "saucealot:bbq-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:winereduction-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:mushroomketchup-*", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:coloneltso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:whitegravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:browngravy", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:queso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:spicyqueso", "quantity": 10 },
+					{ "type": "item", "code": "saucealot:syrupglaze-*", "quantity": 10 }
+				]
+			},
+			{ "inputs": [{ "type": "item", "code": "baconbaconbacon:baconwrappedmeat-poultry-cured", "quantity": 1 }] }
+		],
+		"output": { "type": "item", "code": "saucealot:saucedbaconwrapped-poultry-cured", "stackSize": 1 }
+	}
+]

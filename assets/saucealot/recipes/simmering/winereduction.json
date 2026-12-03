@@ -6,7 +6,7 @@
 				"code": "game:ciderportion-*",
 				"quantity": 20,
 				"name": "fruit",
-				"skipVariants": ["mead", "spelt", "rice", "rye", "amaranth", "cassava"]
+				"skipVariants": ["mead", "spelt", "rice", "rye", "amaranth", "cassava", "plumnatal", "guava", "gooseberry", "kumquat", "cactusfruit"]
 			},
 			{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }
 		],

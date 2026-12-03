@@ -1,0 +1,666 @@
+[
+	{
+		"op": "addeach",
+		"path": "/ingredients/0/validStacks/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-raw",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cooked",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-crispy",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cured",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cookedcured",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-raw",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cooked",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cured",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cookedcured",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-raw",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cooked",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cured",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cookedcured",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-raw",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cooked",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cured",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cookedcured",
+				"shapeElement": "bowl/meat stew/*",
+				"textureMapping": [
+					"meat",
+					"group6"
+				]
+			}
+		],
+		"file": "game:recipes/cooking/meatystew.json",
+		"side": "server",
+		"dependsOn": [
+			{
+				"modid": "baconbaconbacon"
+			}
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/ingredients/3/validStacks/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-raw",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cooked",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-crispy",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cured",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cookedcured",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-raw",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cooked",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cured",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cookedcured",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-raw",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cooked",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cured",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cookedcured",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-raw",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cooked",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cured",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cookedcured",
+				"shapeElement": "bowl/red meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			}
+		],
+		"file": "game:recipes/cooking/meatystew.json",
+		"side": "server",
+		"dependsOn": [
+			{
+				"modid": "baconbaconbacon"
+			}
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/ingredients/4/validStacks/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-raw",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cooked",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-crispy",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cured",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cookedcured",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-raw",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cooked",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cured",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cookedcured",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-raw",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cooked",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cured",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cookedcured",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-raw",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cooked",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cured",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cookedcured",
+				"shapeElement": "bowl/red meat 2/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			}
+		],
+		"file": "game:recipes/cooking/meatystew.json",
+		"side": "server",
+		"dependsOn": [
+			{
+				"modid": "baconbaconbacon"
+			}
+		]
+	},
+	{
+		"op": "addeach",
+		"path": "/ingredients/4/validStacks/-",
+		"value": [
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-raw",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cooked",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-crispy",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cured",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbacon-cookedcured",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-raw",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cooked",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cured",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-redmeat-cookedcured",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-raw",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cooked",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cured",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-bushmeat-cookedcured",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-raw",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cooked",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cured",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:saucedbaconwrapped-poultry-cookedcured",
+				"shapeElement": "bowl/meat/*",
+				"textureMapping": [
+					"meat",
+					"group2"
+				]
+			}
+		],
+		"file": "game:recipes/cooking/soup.json",
+		"side": "server",
+		"dependsOn": [
+			{
+				"modid": "baconbaconbacon"
+			}
+		]
+	}
+]
