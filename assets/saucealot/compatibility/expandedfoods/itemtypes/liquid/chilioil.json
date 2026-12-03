@@ -11,7 +11,7 @@
 		"waterTightContainerProps": {
 			"containable": true,
 			"itemsPerLitre": 100,
-			"texture": { "base": "game:block/liquid/dye/red", "alpha": 180 },
+			"texture": { "base": "saucealot:block/liquid/chilioil", "alpha": 180 },
 			"allowSpill": true,
 			"whenSpilled": {
 				"action": "DropContents",
@@ -23,7 +23,7 @@
 		"sandwich:whenOnSandwich": {
 			"shape": { "base": "sandwich:item/sandwich_ingredients_vanilla/liquid" },
 			"textures": {
-				"all": { "base": "game:block/liquid/dye/red", "alpha": 180 }
+				"all": { "base": "saucealot:block/liquid/chilioil", "alpha": 180 }
 			},
 			"size": 0.01025,
 			"rotate": true,
@@ -35,7 +35,7 @@
 			"litresPerLayer": 0.1
 		},
 		"inPieProperties": {
-			"texture": "game:block/liquid/dye/red",
+			"texture": "saucealot:block/liquid/chilioil",
 			"partType": "Topping",
 			"toppingShapeElement": "origin/base/topping syrup gear/*",
 			"mixingCodes": ["vegetable", "mushroom", "potpie", "cottagefruit", "meatfruit", "nutfruit", "fruitmushroom", "soynut", "meatnut", "vegetablenut", "cheeseveg", "meatquiche", "cheesemeatveg", "meatvegquiche", "vegmushroomquiche", "meatmushroomquiche", "soypotpie", "nutfruitmeatveg", "soymushroom", "soycheesevegmushroom", "soyfruitnut", "soynutmushroom", "soymushroomoffwhite", "soymushroomorange", "soymushroomwhite"]
@@ -43,7 +43,7 @@
 	},
 	"shape": { "base": "game:item/liquid" },
 	"textures": {
-		"material": { "base": "game:block/liquid/dye/red", "alpha": 180 }
+		"material": { "base": "saucealot:block/liquid/chilioil", "alpha": 180 }
 	},
 	"creativeinventoryStacks": [ { "tabs": ["general", "liquids", "saucealot"], "stacks": [ { "type": "block", "code": "game:woodbucket", "attributes": { "ucontents": [ { "type":"item", "code": "saucealot:chilioil", "makefull": true } ] } } ] } ],
 	"maxstacksize": 5000,

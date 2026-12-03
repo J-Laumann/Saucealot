@@ -1,0 +1,26 @@
+[
+	{
+		"op": "addmerge",
+		"path": "/textures/sauce-brown",
+		"value": { "base": "game:block/liquid/dye/brown" },
+		"file": "game:blocktypes/clay/fired/pot.json"
+	},
+	{
+		"op": "addmerge",
+		"path": "/textures/sauce-darkred",
+		"value": { "base": "game:block/food/pie/fill-redmeat" },
+		"file": "game:blocktypes/clay/fired/pot.json"
+	},
+	{
+		"op": "addmerge",
+		"path": "/textures/sauce-cheddar",
+		"value": { "base": "game:block/food/pie/fill-cheddar" },
+		"file": "game:blocktypes/clay/fired/pot.json"
+	},
+	{
+		"op": "addmerge",
+		"path": "/textures/sauce-red",
+		"value": { "base": "game:block/liquid/dye/red" },
+		"file": "game:blocktypes/clay/fired/pot.json"
+	}
+]

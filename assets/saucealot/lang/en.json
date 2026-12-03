@@ -238,6 +238,16 @@
   "recipeingredient-item-coloneltso-insturmentalcase": "Colonel Tso's sauce",
   "recipeingredient-item-coloneltso-topping": "Colonel Tso's sauce",
 
+  "item-teriyaki": "Teriyaki sauce",
+  "incontainer-item-teriyaki": "Teriyaki sauce",
+  "game:incontainer-item-teriyaki": "Teriyaki sauce",
+  "itemdesc-teriyaki": "A sweet and savory glaze of soy sauce and honey.",
+  "game:recipeingredient-item-teriyaki": "teriyaki sauce",
+  "game:recipeingredient-item-teriyaki-insturmentalcase": "teriyaki sauce",
+  "recipeingredient-item-teriyaki": "teriyaki sauce",
+  "recipeingredient-item-teriyaki-insturmentalcase": "teriyaki sauce",
+  "recipeingredient-item-teriyaki-topping": "teriyaki sauce",
+
 
   
 
@@ -506,15 +516,15 @@
   "recipeingredient-item-spicyqueso-insturmentalcase": "spicy queso",
   "recipeingredient-item-spicyqueso-topping": "spicy queso",
 
-  "item-chilioil": "Chili oil",
-  "incontainer-item-chilioil": "Chili oil",
-  "game:incontainer-item-chilioil": "Chili oil",
-  "itemdesc-chilioil": "A spicy oil infused with soy sauce and peppers.",
-  "game:recipeingredient-item-chilioil": "chili oil",
-  "game:recipeingredient-item-chilioil-insturmentalcase": "chili oil",
-  "recipeingredient-item-chilioil": "chili oil",
-  "recipeingredient-item-chilioil-insturmentalcase": "chili oil",
-  "recipeingredient-item-chilioil-topping": "chili oil",
+  "item-chilioil": "Chili crisp",
+  "incontainer-item-chilioil": "Chili crisp",
+  "game:incontainer-item-chilioil": "Chili crisp",
+  "itemdesc-chilioil": "A spicy chili crisp of oil, soy sauce, peppers, and toasted seeds.",
+  "game:recipeingredient-item-chilioil": "chili crisp",
+  "game:recipeingredient-item-chilioil-insturmentalcase": "chili crisp",
+  "recipeingredient-item-chilioil": "chili crisp",
+  "recipeingredient-item-chilioil-insturmentalcase": "chili crisp",
+  "recipeingredient-item-chilioil-topping": "chili crisp",
 
   "item-mayo": "Mayonnaise",
   "incontainer-item-mayo": "Mayonnaise",

@@ -9,7 +9,7 @@
 				"shapeElement": "bowl/meat stew/*",
 				"textureMapping": [
 					"meat",
-					"group2"
+					"group6"
 				]
 			}
 		],
@@ -28,7 +28,7 @@
 			{
 				"type": "item",
 				"code": "saucealot:saucedmeat-primemeat-raw",
-				"shapeElement": "bowl/meat stew/*",
+				"shapeElement": "bowl/red meat/*",
 				"textureMapping": [
 					"meat",
 					"group2"
@@ -50,7 +50,7 @@
 			{
 				"type": "item",
 				"code": "saucealot:saucedmeat-primemeat-raw",
-				"shapeElement": "bowl/meat stew/*",
+				"shapeElement": "bowl/red meat 2/*",
 				"textureMapping": [
 					"meat",
 					"group2"
@@ -326,10 +326,10 @@
 			{
 				"type": "item",
 				"code": "saucealot:saucedmeat-primemeat-raw",
-				"shapeElement": "bowl/meatnugget 1/*",
+				"shapeElement": "bowl/meat/*",
 				"textureMapping": [
-					"meatnugget",
-					"group6"
+					"meat",
+					"group2"
 				]
 			}
 		],

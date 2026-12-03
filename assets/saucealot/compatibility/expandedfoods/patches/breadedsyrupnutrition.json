@@ -4,7 +4,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -45,7 +46,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -86,7 +88,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -127,7 +130,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -168,7 +172,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -209,7 +214,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -250,7 +256,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -291,7 +298,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -332,7 +340,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
@@ -373,7 +382,8 @@
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
 			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
-			"saucealot:coloneltso": { "satiety": 6, "health": 0.05, "foodcategory": "Protein" },
+			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
+			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
 			"saucealot:whitegravy": { "satiety": 7, "health": 0.05, "foodcategory": "Dairy" },
 			"saucealot:browngravy": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },

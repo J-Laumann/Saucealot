@@ -17,8 +17,8 @@
 				"action": "DropContents",
 				"stack": { "type": "item", "code": "saucealot:coloneltso" } 
 			},
-			"nutritionPropsPerLitre": { "satiety": 600, "health": 5, "foodcategory": "Protein" },
-			"nutritionPropsPerLitreWhenInMeal": { "satiety": 600, "health": 5, "foodcategory": "Protein" }
+			"nutritionPropsPerLitre": { "satiety": 900, "health": 10, "foodcategory": "Protein" },
+			"nutritionPropsPerLitreWhenInMeal": { "satiety": 900, "health": 10, "foodcategory": "Protein" }
 		}
 	},
 	"shape": { "base": "game:item/liquid" },

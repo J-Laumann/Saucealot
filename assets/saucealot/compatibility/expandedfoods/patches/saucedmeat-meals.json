@@ -6,36 +6,36 @@
 			{
 				"type": "item",
 				"code": "saucealot:saucedmeat-redmeat-raw",
-				"shapeElement": "bowl/meatnugget 1/*",
+				"shapeElement": "bowl/meat/*",
 				"textureMapping": [
-					"meatnugget",
-					"group6"
+					"meat",
+					"group2"
 				]
 			},
 			{
 				"type": "item",
 				"code": "saucealot:saucedmeat-bushmeat-raw",
-				"shapeElement": "bowl/meatnugget 1/*",
+				"shapeElement": "bowl/meat/*",
 				"textureMapping": [
-					"meatnugget",
-					"group8"
+					"meat",
+					"group7"
 				]
 			},
 			{
 				"type": "item",
 				"code": "saucealot:saucedmeat-poultry-raw",
-				"shapeElement": "bowl/meatnugget 1/*",
+				"shapeElement": "bowl/meat/*",
 				"textureMapping": [
-					"meatnugget",
-					"group5"
+					"meat",
+					"group3"
 				]
 			},
 			{
 				"type": "item",
 				"code": "saucealot:saucedmeat-fish-raw",
-				"shapeElement": "bowl/meatnugget 1/*",
+				"shapeElement": "bowl/meat/*",
 				"textureMapping": [
-					"meatnugget",
+					"meat",
 					"group1"
 				]
 			}

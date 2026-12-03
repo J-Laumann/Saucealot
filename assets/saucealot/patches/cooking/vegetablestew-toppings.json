@@ -3,22 +3,131 @@
 		"op": "addeach",
 		"path": "/ingredients/4/validStacks/-",
 		"value": [
-			{ "type": "item", "code": "saucealot:bbq-*", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:coloneltso", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:winereduction-*", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:whitegravy", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:browngravy", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:queso", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:spicyqueso", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:chilioil", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:mayo", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:tartar", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:mushroomketchup-*", "shapeElement": "bowl/topping/*" },
-			{ "type": "item", "code": "saucealot:syrupglaze-*", "shapeElement": "bowl/topping/*" }
+			{
+				"type": "item",
+				"code": "saucealot:mushroomketchup-*",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-brown"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:syrupglaze-*",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"honey"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:winereduction-*",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-darkred"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:bbq-*",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-darkred"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:coloneltso",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-brown"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:teriyaki",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-darkred"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:browngravy",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-brown"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:whitegravy",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"milkportion"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:mayo",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"milkportion"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:tartar",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"milkportion"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:queso",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-cheddar"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:spicyqueso",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-cheddar"
+				]
+			},
+			{
+				"type": "item",
+				"code": "saucealot:chilioil",
+				"shapeElement": "bowl/topping/*",
+				"textureMapping": [
+					"topping",
+					"sauce-red"
+				]
+			}
 		],
 		"side": "server",
 		"file": "game:recipes/cooking/vegetablestew.json",
-		"dependsOn": [{ "modid": "expandedfoods" }]
+		"dependsOn": [
+			{
+				"modid": "expandedfoods"
+			}
+		]
 	},
 	{
 		"op": "add",
@@ -26,18 +135,123 @@
 		"value": {
 			"code": "topping",
 			"validStacks": [
-				{ "type": "item", "code": "saucealot:bbq-*", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:coloneltso", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:winereduction-*", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:whitegravy", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:browngravy", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:queso", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:spicyqueso", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:chilioil", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:mayo", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:tartar", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:mushroomketchup-*", "shapeElement": "bowl/topping/*" },
-				{ "type": "item", "code": "saucealot:syrupglaze-*", "shapeElement": "bowl/topping/*" }
+				{
+					"type": "item",
+					"code": "saucealot:mushroomketchup-*",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-brown"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:syrupglaze-*",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"honey"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:winereduction-*",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-darkred"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:bbq-*",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-darkred"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:coloneltso",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-brown"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:teriyaki",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-darkred"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:browngravy",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-brown"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:whitegravy",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"milkportion"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:mayo",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"milkportion"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:tartar",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"milkportion"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:queso",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-cheddar"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:spicyqueso",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-cheddar"
+					]
+				},
+				{
+					"type": "item",
+					"code": "saucealot:chilioil",
+					"shapeElement": "bowl/topping/*",
+					"textureMapping": [
+						"topping",
+						"sauce-red"
+					]
+				}
 			],
 			"minQuantity": 0,
 			"maxQuantity": 1,
@@ -46,6 +260,11 @@
 		},
 		"side": "server",
 		"file": "game:recipes/cooking/vegetablestew.json",
-		"dependsOn": [{ "modid": "expandedfoods", "invert": true }]
+		"dependsOn": [
+			{
+				"modid": "expandedfoods",
+				"invert": true
+			}
+		]
 	}
 ]
