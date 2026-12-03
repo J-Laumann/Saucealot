@@ -3,7 +3,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -45,7 +45,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -87,7 +87,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -129,7 +129,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -171,7 +171,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -213,7 +213,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -255,7 +255,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -297,7 +297,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -339,7 +339,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },
@@ -381,7 +381,7 @@
 		"op": "addmerge",
 		"path": "/attributes/expandedNutritionProps",
 		"value": {
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:coloneltso": { "satiety": 9, "health": 0.1, "foodcategory": "Protein" },
 			"saucealot:teriyaki": { "satiety": 7, "health": 0.05, "foodcategory": "Protein" },
 			"saucealot:winereduction-*": { "satiety": 7, "health": 0.1, "foodcategory": "Fruit" },

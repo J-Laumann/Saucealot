@@ -35,8 +35,8 @@
 				"action": "DropContents",
 				"stack": { "type": "item", "code": "saucealot:bbq-{fruit}" } 
 			},
-			"nutritionPropsPerLitre": { "satiety": 500, "health": 5, "foodcategory": "Fruit" },
-			"nutritionPropsPerLitreWhenInMeal": { "satiety": 500, "health": 5, "foodcategory": "Fruit" }
+			"nutritionPropsPerLitre": { "satiety": 900, "health": 5, "foodcategory": "Fruit" },
+			"nutritionPropsPerLitreWhenInMeal": { "satiety": 900, "health": 5, "foodcategory": "Fruit" }
 		}
 	},
 	"shape": { "base": "game:item/liquid" },

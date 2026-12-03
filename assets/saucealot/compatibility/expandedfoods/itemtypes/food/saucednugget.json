@@ -20,7 +20,7 @@
 			"saucealot:tartar": { "satiety": 8, "health": 0.025, "foodcategory": "Protein" },
 			"expandedfoods:soysauce": { "satiety": 6.4, "health": 0.1, "foodcategory": "Protein" },
 			"expandedfoods:fishsauce": { "satiety": 5, "foodcategory": "Protein" },
-			"saucealot:bbq-*": { "satiety": 5, "health": 0.05, "foodcategory": "Fruit" },
+			"saucealot:bbq-*": { "satiety": 9, "health": 0.05, "foodcategory": "Fruit" },
 			"saucealot:syrupglaze-honey": { "satiety": 2.5, "foodcategory": "Fruit" },
 			"saucealot:syrupglaze-maple": { "satiety": 6, "foodcategory": "Fruit" },
 			"saucealot:syrupglaze-birch": { "satiety": 6, "foodcategory": "Fruit" },
