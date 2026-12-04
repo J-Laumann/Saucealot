@@ -1,0 +1,38 @@
+[
+	{
+		"op": "addmerge",
+		"path": "/attributes/expandedNutritionPropsByType/*-raw/saucealot:saucedmeat-primemeat-raw",
+		"value": {
+			"saturation": 400,
+			"foodcategory": "Protein",
+			"health": 1
+		},
+		"file": "expandedfoods:itemtypes/food/mixing/dumpling.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }, { "modid": "butchering" }]
+	},
+	{
+		"op": "addmerge",
+		"path": "/1/ingredients/1/inputs/-",
+		"value": {
+			"type": "item",
+			"code": "saucealot:saucedmeat-primemeat-raw",
+			"quantity": 1
+		},
+		"file": "expandedfoods:recipes/kneading/dumpling.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }, { "modid": "butchering" }]
+	},
+	{
+		"op": "addmerge",
+		"path": "/3/ingredients/1/inputs/-",
+		"value": {
+			"type": "item",
+			"code": "saucealot:saucedmeat-primemeat-raw",
+			"quantity": 1
+		},
+		"file": "expandedfoods:recipes/kneading/dumpling.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }, { "modid": "butchering" }]
+	}
+]

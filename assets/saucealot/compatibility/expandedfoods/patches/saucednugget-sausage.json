@@ -1,0 +1,226 @@
+[
+	{
+		"op": "addmerge",
+		"path": "/attributes/expandedNutritionPropsByType/@*-(raw|curing)",
+		"value": {
+			"saucealot:saucednugget-bushmeat-raw": { "saturation": 130, "foodcategory": "Protein" },
+			"saucealot:saucednugget-poultry-raw": { "saturation": 220, "foodcategory": "Protein" },
+			"saucealot:saucednugget-redmeat-raw": { "saturation": 310, "foodcategory": "Protein" }
+		},
+		"file": "expandedfoods:itemtypes/food/mixing/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "addmerge",
+		"path": "/attributes/renderIngredients",
+		"value": {
+			"saucealot:saucednugget-bushmeat-raw": "expandedfoods:shapes/item/food/meat/sausage-bushmeat.json",
+			"saucealot:saucednugget-poultry-raw": "expandedfoods:shapes/item/food/meat/sausage-poultry.json",
+			"saucealot:saucednugget-redmeat-raw": "expandedfoods:shapes/item/food/meat/sausage-redmeat.json"
+		},
+		"file": "expandedfoods:itemtypes/food/mixing/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "addmerge",
+		"path": "/attributes/expandedNutritionProps",
+		"value": {
+			"saucealot:saucednugget-fish-raw": { "saturation": 115, "foodcategory": "Protein" }
+		},
+		"file": "expandedfoods:itemtypes/food/mixing/sausagefish.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "addmerge",
+		"path": "/attributes/renderIngredients",
+		"value": {
+			"saucealot:saucednugget-fish-raw": "expandedfoods:shapes/item/food/meat/sausage-poultry.json"
+		},
+		"file": "expandedfoods:itemtypes/food/mixing/sausagefish.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-bushmeat-raw", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-bushmeat-raw", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-poultry-raw", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-poultry-raw", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-redmeat-raw", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-redmeat-raw", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-bushmeat-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:salt", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-bushmeat-curing", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-poultry-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:salt", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-poultry-curing", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-redmeat-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:salt", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-redmeat-curing", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-bushmeat-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:cheese-cheddar-1slice", "quantity": 1 }, { "type": "item", "code": "game:cheese-blue-1slice", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-bushmeatcheese-raw", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-poultry-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:cheese-cheddar-1slice", "quantity": 1 }, { "type": "item", "code": "game:cheese-blue-1slice", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-poultrycheese-raw", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-redmeat-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:cheese-cheddar-1slice", "quantity": 1 }, { "type": "item", "code": "game:cheese-blue-1slice", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-redmeatcheese-raw", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-bushmeat-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:cheese-cheddar-1slice", "quantity": 1 }, { "type": "item", "code": "game:cheese-blue-1slice", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:salt", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-bushmeatcheese-curing", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-poultry-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:cheese-cheddar-1slice", "quantity": 1 }, { "type": "item", "code": "game:cheese-blue-1slice", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:salt", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-poultrycheese-curing", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	},
+	{
+		"op": "add",
+		"path": "/-",
+		"value": {
+			"ingredients": [
+				{ "inputs": [{ "type": "item", "code": "game:fat-rendered", "quantity": 1 }, { "type": "item", "code": "expandedfoods:lard", "quantity": 10 }] },
+				{ "inputs": [{ "type": "item", "code": "saucealot:saucednugget-redmeat-raw", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:cheese-cheddar-1slice", "quantity": 1 }, { "type": "item", "code": "game:cheese-blue-1slice", "quantity": 1 }] },
+				{ "inputs": [{ "type": "item", "code": "game:salt", "quantity": 1 }] }
+			],
+			"output": { "type": "item", "code": "expandedfoods:sausage-redmeatcheese-curing", "stackSize": 1 }
+		},
+		"file": "expandedfoods:recipes/kneading/sausage.json",
+		"side": "server",
+		"dependsOn": [{ "modid": "expandedfoods" }]
+	}
+]
